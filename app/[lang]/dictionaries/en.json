@@ -1,0 +1,110 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "share": "Share"
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact",
+    "settings": "Settings",
+    "language": "Language"
+  },
+  "pwa": {
+    "install": {
+      "title": "Install App",
+      "description": "Add this app to your home screen for quick access.",
+      "button": "Install",
+      "notNow": "Not now",
+      "installing": "Installing..."
+    },
+    "offline": {
+      "title": "You're Offline",
+      "backOnline": "Back Online",
+      "description": "Some features may not be available while offline."
+    },
+    "update": {
+      "available": "Update Available",
+      "description": "A new version of the app is available.",
+      "reload": "Reload",
+      "dismiss": "Dismiss"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Next.js PWA",
+      "subtitle": "Template",
+      "description": "A modern Progressive Web App built with Next.js 15, React 19, and Tailwind CSS 4. Fast, reliable, and engaging user experiences across all devices.",
+      "getStarted": "Get Started",
+      "viewDocs": "View Documentation"
+    },
+    "features": {
+      "title": "Modern PWA Features",
+      "subtitle": "Everything you need for a production-ready progressive web app",
+      "lightningFast": {
+        "title": "Lightning Fast",
+        "description": "Optimized with Next.js 15 and modern build tools for instant loading."
+      },
+      "mobileFirst": {
+        "title": "Mobile First",
+        "description": "Responsive design that works perfectly on all devices and screen sizes."
+      },
+      "secureReliable": {
+        "title": "Secure & Reliable",
+        "description": "Built with security best practices and offline-first architecture."
+      },
+      "modernUI": {
+        "title": "Modern UI",
+        "description": "Beautiful interfaces built with Tailwind CSS 4 and modern design patterns."
+      },
+      "pwaReady": {
+        "title": "PWA Ready",
+        "description": "Full Progressive Web App capabilities with service workers and caching."
+      },
+      "typeSafe": {
+        "title": "Type Safe",
+        "description": "Complete TypeScript support for robust, maintainable code."
+      }
+    },
+    "technologies": {
+      "title": "Built With Modern Technologies"
+    },
+    "cta": {
+      "title": "Ready to get started?",
+      "description": "Install this PWA and experience the future of web applications.",
+      "install": "Install Now"
+    }
+  },
+  "languages": {
+    "en": "EN",
+    "uk": "UK",
+    "pl": "Pl"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "subtitle": "404",
+    "description": "Sorry, we couldn't find the page you're looking for. The page might have been moved, deleted, or the URL might be incorrect.",
+    "goHome": "Go Home",
+    "suggestions": {
+      "title": "What you can do:",
+      "checkUrl": "Check the URL for typos",
+      "useNavigation": "Use the navigation menu",
+      "searchSite": "Search our site",
+      "contactSupport": "Contact support if you need help"
+    }
+  }
+}

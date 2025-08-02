@@ -1,0 +1,110 @@
+{
+  "common": {
+    "loading": "Ładowanie...",
+    "error": "Błąd",
+    "retry": "Ponów",
+    "close": "Zamknij",
+    "cancel": "Anuluj",
+    "confirm": "Potwierdź",
+    "save": "Zapisz",
+    "delete": "Usuń",
+    "edit": "Edytuj",
+    "back": "Wstecz",
+    "next": "Dalej",
+    "previous": "Poprzedni",
+    "search": "Szukaj",
+    "filter": "Filtruj",
+    "sort": "Sortuj",
+    "share": "Udostępnij"
+  },
+  "navigation": {
+    "home": "Strona główna",
+    "about": "O nas",
+    "contact": "Kontakt",
+    "settings": "Ustawienia",
+    "language": "Język"
+  },
+  "pwa": {
+    "install": {
+      "title": "Zainstaluj aplikację",
+      "description": "Dodaj tę aplikację do ekranu głównego, aby uzyskać szybki dostęp.",
+      "button": "Zainstaluj",
+      "notNow": "Nie teraz",
+      "installing": "Instalowanie..."
+    },
+    "offline": {
+      "title": "Jesteś offline",
+      "backOnline": "Znów online",
+      "description": "Niektóre funkcje mogą być niedostępne w trybie offline."
+    },
+    "update": {
+      "available": "Dostępna aktualizacja",
+      "description": "Dostępna jest nowa wersja aplikacji.",
+      "reload": "Przeładuj",
+      "dismiss": "Odrzuć"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Next.js PWA",
+      "subtitle": "Szablon",
+      "description": "Nowoczesna progresywna aplikacja internetowa zbudowana z Next.js 15, React 19 i Tailwind CSS 4. Szybkie, niezawodne i angażujące doświadczenia użytkownika na wszystkich urządzeniach.",
+      "getStarted": "Rozpocznij",
+      "viewDocs": "Zobacz dokumentację"
+    },
+    "features": {
+      "title": "Nowoczesne funkcje PWA",
+      "subtitle": "Wszystko, czego potrzebujesz do gotowej do produkcji progresywnej aplikacji internetowej",
+      "lightningFast": {
+        "title": "Błyskawicznie szybka",
+        "description": "Zoptymalizowana z Next.js 15 i nowoczesnymi narzędziami do natychmiastowego ładowania."
+      },
+      "mobileFirst": {
+        "title": "Mobile First",
+        "description": "Responsywny design, który doskonale działa na wszystkich urządzeniach i rozmiarach ekranów."
+      },
+      "secureReliable": {
+        "title": "Bezpieczna i niezawodna",
+        "description": "Zbudowana z najlepszymi praktykami bezpieczeństwa i architekturą offline-first."
+      },
+      "modernUI": {
+        "title": "Nowoczesny interfejs",
+        "description": "Piękne interfejsy zbudowane z Tailwind CSS 4 i nowoczesnymi wzorcami projektowymi."
+      },
+      "pwaReady": {
+        "title": "Gotowa PWA",
+        "description": "Pełne możliwości progresywnej aplikacji internetowej z service workerami i cache'owaniem."
+      },
+      "typeSafe": {
+        "title": "Bezpieczna typowo",
+        "description": "Pełne wsparcie TypeScript dla solidnego, łatwego w utrzymaniu kodu."
+      }
+    },
+    "technologies": {
+      "title": "Zbudowana z nowoczesnymi technologiami"
+    },
+    "cta": {
+      "title": "Gotowy, aby zacząć?",
+      "description": "Zainstaluj tę PWA i doświadcz przyszłości aplikacji internetowych.",
+      "install": "Zainstaluj teraz"
+    }
+  },
+  "languages": {
+    "en": "EN",
+    "uk": "UK",
+    "pl": "PL"
+  },
+  "notFound": {
+    "title": "Strona nie została znaleziona",
+    "subtitle": "404",
+    "description": "Przepraszamy, nie możemy znaleźć strony, której szukasz. Strona mogła zostać przeniesiona, usunięta lub URL może być nieprawidłowy.",
+    "goHome": "Strona główna",
+    "suggestions": {
+      "title": "Co możesz zrobić:",
+      "checkUrl": "Sprawdź URL pod kątem błędów",
+      "useNavigation": "Użyj menu nawigacji",
+      "searchSite": "Przeszukaj naszą stronę",
+      "contactSupport": "Skontaktuj się z pomocą techniczną, jeśli potrzebujesz pomocy"
+    }
+  }
+}
